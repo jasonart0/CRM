@@ -1,5 +1,7 @@
 import { Component, EventEmitter, Output, Input } from '@angular/core';
+import { AutoNavigatorComponent } from 'auto-navigator';
 import { ThemeService } from '../../theme.service';
+
 
 
 
@@ -7,7 +9,7 @@ import { ThemeService } from '../../theme.service';
   selector: 'app-header',
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.css'],
-  imports: [ ],
+  imports: [AutoNavigatorComponent],
 })
 export class HeaderComponent {
   @Output() menuToggle = new EventEmitter<void>();
