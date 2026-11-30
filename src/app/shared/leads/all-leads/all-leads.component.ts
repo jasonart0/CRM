@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
-import { MetricsGridComponent } from 'metrics-grid';
+import { MetricsGridComponent } from '../../../services/metrics-grid/lib/metrics-grid.component';
 
 @Component({
   selector: 'all-leads',
