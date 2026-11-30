@@ -8,7 +8,6 @@
 
 # Node
 /node_modules
-/.env.navigator
 npm-debug.log
 yarn-error.log
 
