@@ -65,7 +65,8 @@
               "buildTarget": "mx-crm:build:production"
             },
             "development": {
-              "buildTarget": "mx-crm:build:development"
+              "buildTarget": "mx-crm:build:development",
+              "proxyConfig": "proxy.navigator.json"
             }
           },
           "defaultConfiguration": "development"

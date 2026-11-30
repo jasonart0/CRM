@@ -1,7 +1,9 @@
+import { isDevMode } from '@angular/core';
 import type { NavigatorConfig } from 'auto-navigator';
 
 export const navigatorConfig: NavigatorConfig = {
   appId: 'mx-crm',
+  openAiNarrationEndpoint: isDevMode() ? '/api/navigator/realtime' : undefined,
   announceOnFirstVisit: true,
   features: [{
     id: 'messages-inbox',
